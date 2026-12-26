@@ -4,6 +4,8 @@
 pour l'usine UNIA DZ : supervision en temps réel, jumeau numérique 3D de l'atelier et gestion complète de l'usine,
 de l'achat des pièces à la livraison des tracteurs.
 
+**Voir le projet en ligne : [awiidev.site — Réalisations](https://awiidev.site/#work)**
+
 ![Atelier 3D : jumeau numérique de la ligne de production](screenshots/02-atelier-3d.webp)
 
 > Ce dépôt présente le projet en images. Le code source n'est pas publié : le logiciel est exclusif à son client.
@@ -42,5 +44,6 @@ Electron · React · Three.js · Laravel · MySQL
 - Site : [awiidev.site](https://awiidev.site)
 - WhatsApp : [+213 660 90 51 35](https://wa.me/213660905135?text=Bonjour%20AwiiDev%2C%20j%27ai%20vu%20UNIA%20DZ%20System%20et%20je%20souhaite%20un%20logiciel%20sur%20mesure.)
 - Facebook : [facebook.com/awiidev](https://facebook.com/awiidev)
+- GitHub : [github.com/AwiiDev](https://github.com/AwiiDev)
 
 © AwiiDev. Tous droits réservés.
